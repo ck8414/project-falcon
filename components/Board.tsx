@@ -4,7 +4,7 @@ import GcxScope from "./ui/GcxScope";
 // Names are shown only once filled in below, in card order:
 // 1) M&A and Capital Relations  2) Finance, Controls & Governance
 // 3) Transactions & Capital Deployment  4) Revenue Cycle Operations
-const BOARD_NAMES: string[] = ["", "", "", ""];
+const BOARD_NAMES: string[] = ["Jack Squires", "Elias Nader", "Gib Dunham", "Jeff Strauss"];
 
 export default function Board() {
   return (
