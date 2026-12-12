@@ -989,8 +989,8 @@
 .gcx .bm-portrait svg { width:92px; height:92px; }
 .gcx .bm-portrait .bm-mono { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-family:var(--font-playfair), 'Playfair Display',serif; font-weight:800; font-size:17px; color:var(--gold); letter-spacing:0.02em; }
 .gcx .bm-seat { font-size:10px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:6px; }
-.gcx .bm-name { font-family:var(--font-playfair), 'Playfair Display',serif; font-size:15px; font-style:italic; color:var(--steel); margin-bottom:4px; }
-.gcx .bm-card h3 { font-size:25px; font-weight:800; color:#fff; line-height:1.2; letter-spacing:-0.01em; }
+.gcx .bm-area { font-size:15px; font-weight:500; color:var(--steel); line-height:1.4; margin-top:6px; }
+.gcx .bm-card h3 { font-size:28px; font-weight:700; color:#fff; line-height:1.2; letter-spacing:-0.01em; }
 .gcx .bm-chips { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
 .gcx .bm-chips span { font-size:11px; font-weight:600; letter-spacing:0.03em; color:#E9D9AE; background:rgba(196,151,60,0.1); border:1px solid rgba(196,151,60,0.3); border-radius:20px; padding:5px 12px; }
 .gcx .bm-metrics { display:grid; grid-template-columns:1fr 1fr; border-top:1px solid rgba(196,151,60,0.2); border-bottom:1px solid rgba(196,151,60,0.2); margin-bottom:24px; }
@@ -1025,7 +1025,7 @@
   .gcx .bm-card { padding:32px 24px 28px; }
   .gcx .bm-top { gap:16px; } .gcx .bm-portrait, .gcx .bm-portrait svg { width:72px; height:72px; flex-basis:72px; }
   .gcx .bm-portrait .bm-mono { font-size:14px; }
-  .gcx .bm-card h3 { font-size:21px; }
+  .gcx .bm-card h3 { font-size:23px; }
   .gcx .guide-row { grid-template-columns:1fr; }
   .gcx .board-stats strong { font-size:28px; }
   .gcx .dropdown-panel.sm { width:auto; }

@@ -1,7 +1,7 @@
 import GcxScope from "./ui/GcxScope";
 
 // Board & Advisors (from mock-up v3, Dec 2026).
-// Names are shown only once filled in below, in card order:
+// Board member names, in card order (shown as each card's heading):
 // 1) M&A and Capital Relations  2) Finance, Controls & Governance
 // 3) Transactions & Capital Deployment  4) Revenue Cycle Operations
 const BOARD_NAMES: string[] = ["Jack Squires", "Elias Nader", "Gib Dunham", "Jeff Strauss"];
@@ -34,8 +34,8 @@ export default function Board() {
           </svg><span className="bm-mono">M&amp;A</span></div>
           <div>
             <div className="bm-seat">Board Member</div>
-            {BOARD_NAMES[0] && <div className="bm-name">{BOARD_NAMES[0]}</div>}
-            <h3>M&amp;A and Capital Relations</h3>
+            <h3>{BOARD_NAMES[0]}</h3>
+            <div className="bm-area">M&amp;A and Capital Relations</div>
           </div>
         </div>
         <div className="bm-chips"><span>Capital structure</span><span>Deal origination</span><span>Valuation</span><span>Lender positioning</span></div>
@@ -51,8 +51,8 @@ export default function Board() {
           </svg><span className="bm-mono">SA</span></div>
           <div>
             <div className="bm-seat">Senior Strategic Advisor</div>
-            {BOARD_NAMES[1] && <div className="bm-name">{BOARD_NAMES[1]}</div>}
-            <h3>Finance, Controls &amp; Governance</h3>
+            <h3>{BOARD_NAMES[1]}</h3>
+            <div className="bm-area">Finance, Controls &amp; Governance</div>
           </div>
         </div>
         <div className="bm-chips"><span>Financial controls</span><span>Audit readiness</span><span>Capital markets</span><span>Governance</span></div>
@@ -68,8 +68,8 @@ export default function Board() {
           </svg><span className="bm-mono">IB</span></div>
           <div>
             <div className="bm-seat">Investment Banking Lead</div>
-            {BOARD_NAMES[2] && <div className="bm-name">{BOARD_NAMES[2]}</div>}
-            <h3>Transactions &amp; Capital Deployment</h3>
+            <h3>{BOARD_NAMES[2]}</h3>
+            <div className="bm-area">Transactions &amp; Capital Deployment</div>
           </div>
         </div>
         <div className="bm-chips"><span>Deal sourcing</span><span>Transaction structuring</span><span>Capital deployment</span><span>Exit strategy</span></div>
@@ -85,8 +85,8 @@ export default function Board() {
           </svg><span className="bm-mono">RCM</span></div>
           <div>
             <div className="bm-seat">Revenue Cycle Management Industry Lead</div>
-            {BOARD_NAMES[3] && <div className="bm-name">{BOARD_NAMES[3]}</div>}
-            <h3>Revenue Cycle Operations</h3>
+            <h3>{BOARD_NAMES[3]}</h3>
+            <div className="bm-area">Revenue Cycle Operations</div>
           </div>
         </div>
         <div className="bm-chips"><span>Billing</span><span>Collections</span><span>Denial management</span><span>Operating performance</span></div>
