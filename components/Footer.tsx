@@ -20,15 +20,16 @@ function LogoMark() {
 }
 
 const scrollTo = (href: string) => {
-  if (href.startsWith("#")) document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
-  else window.location.href = href;
+  const el = href.startsWith("#") ? document.querySelector(href) : null;
+  if (el) el.scrollIntoView({ behavior: "smooth" });
+  else window.location.href = href.startsWith("#") ? "/" + href : href;
 };
 
 export default function Footer() {
   return (
     <footer style={{ background: "#0D1A3A", borderTop: "4px solid #C4973C", padding: "64px 0 32px" }}>
       <div className="max-w-[1200px] mx-auto px-12">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.8fr_1fr_1fr_1fr] gap-12 mb-14">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr_1fr] gap-12 mb-14">
           <div>
             <div className="mb-4"><LogoMark /></div>
             <p style={{ fontSize: "13px", color: "#9AAAC8", lineHeight: 1.65, fontStyle: "italic", maxWidth: "220px", marginTop: "12px" }}>
@@ -37,7 +38,8 @@ export default function Footer() {
           </div>
           {[
             { title: "Company", links: [["About","#about"],["The RCM Opportunity","#rcm-opportunity"],["Our Edge","#our-edge"],["Our Approach","#approach"],["Vision","#vision"]] },
-            { title: "Insights", links: [["Thought Leadership","#insights"],["Leadership","#leadership"],["Contact","#contact"]] },
+            { title: "RCM Transformation", links: [["Services Overview","#rcm-services"],["Healthcare Providers","/healthcare-providers"],["RCM Companies","/rcm-companies"]] },
+            { title: "Insights", links: [["Thought Leadership","#insights"],["Leadership","#leadership"],["Board & Advisors","#board"],["Contact","#contact"]] },
             { title: "Legal", links: [["Privacy Policy","/privacy-policy"],["Terms of Use","/terms-of-use"],["Disclosures","/disclosures"]] },
           ].map((col) => (
             <div key={col.title}>

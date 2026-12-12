@@ -30,7 +30,7 @@ export default function About() {
               {[
                 "G&C Capital Holdings LLC was founded on a simple but powerful conviction: the U.S. healthcare revenue cycle is undergoing its most consequential transformation in decades, and most of the capital market is not positioned to seize it.",
                 "With deep domain expertise spanning healthcare operations, financial technology, and enterprise software, we are uniquely equipped to identify the companies and platforms that will define the next generation of RCM — and to provide them not just with capital, but with the strategic leverage to win.",
-                "We are practitioners first. We understand the nuances of denial management, prior authorization workflows, payer-provider dynamics, and the regulatory landscape. We know where the friction lives — and where the opportunity hides.",
+                "We are practitioners first. We understand the nuances of denial management, prior authorization workflows, payer-provider dynamics, and the regulatory landscape. We know where the friction lives — and where the opportunity hides. Through <a href=\"#rcm-services\" style=\"color:#142254;font-weight:600;text-decoration:underline;text-underline-offset:3px;\">RCM Transformation as a Service</a>, we put that operating knowledge to work directly for providers and RCM companies.",
               ].map((p, i) => (
                 <p key={i} style={{ fontSize: "16px", lineHeight: 1.8, color: "#2D3748" }} dangerouslySetInnerHTML={{ __html: p }} />
               ))}

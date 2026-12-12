@@ -109,22 +109,22 @@ export default function Hero() {
             className="flex flex-wrap gap-4"
           >
             <button
-              onClick={() => scrollTo("#rcm-opportunity")}
+              onClick={() => scrollTo("#rcm-services")}
               className="inline-flex items-center gap-2 cursor-pointer"
               style={{ background: "#C4973C", color: "#fff", fontFamily: "var(--font-inter)", fontSize: "14px", fontWeight: 700, letterSpacing: "0.06em", padding: "15px 32px", borderRadius: "3px" }}
               onMouseEnter={(e) => { e.currentTarget.style.background = "#A8812E"; (e.currentTarget.style as CSSStyleDeclaration & { transform: string }).transform = "translateY(-1px)"; }}
               onMouseLeave={(e) => { e.currentTarget.style.background = "#C4973C"; (e.currentTarget.style as CSSStyleDeclaration & { transform: string }).transform = "none"; }}
             >
-              Explore Our Thesis &nbsp;→
+              RCM Transformation as a Service &nbsp;→
             </button>
             <button
-              onClick={() => scrollTo("#our-edge")}
+              onClick={() => scrollTo("#rcm-opportunity")}
               className="cursor-pointer"
               style={{ border: "1.5px solid rgba(154,170,200,0.5)", color: "#9AAAC8", fontFamily: "var(--font-inter)", fontSize: "14px", fontWeight: 600, padding: "14px 32px", borderRadius: "3px", background: "transparent" }}
               onMouseEnter={(e) => { e.currentTarget.style.borderColor = "#C4973C"; e.currentTarget.style.color = "#fff"; }}
               onMouseLeave={(e) => { e.currentTarget.style.borderColor = "rgba(154,170,200,0.5)"; e.currentTarget.style.color = "#9AAAC8"; }}
             >
-              Our Differentiation
+              Explore Our Thesis
             </button>
           </motion.div>
         </div>

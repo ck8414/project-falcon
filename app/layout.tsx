@@ -18,7 +18,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "G&C Capital Holdings | RCM Investment & Advisory",
   description:
-    "G&C Capital Holdings is a specialized investment and advisory firm focused on the Revenue Cycle Management ecosystem. We back the companies reshaping healthcare finance.",
+    "G&C Capital Holdings is a healthcare-focused capital and operating partner in revenue cycle management, offering RCM Transformation as a Service for providers and RCM companies.",
   openGraph: {
     title: "G&C Capital Holdings | RCM Investment & Advisory",
     description:

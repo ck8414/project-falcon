@@ -2,9 +2,24 @@
 import { useState } from "react";
 import ScrollReveal from "./ui/ScrollReveal";
 
-export default function Contact() {
+type ContactProps = {
+  banner?: React.ReactNode;
+  heading?: string;
+  intro?: string;
+  defaultInquiry?: string;
+  submitLabel?: string;
+};
+
+export default function Contact({
+  banner = <>Ready to Explore What <span style={{ color: "#C4973C" }}>G&amp;C Capital</span> Can Do For You?</>,
+  heading = "Let\u2019s Start a Conversation.",
+  intro = "Whether you are a healthcare organization seeking strategic capital, a technology platform looking for an experienced growth partner, or an investor seeking exposure to the RCM opportunity \u2014 we would welcome the conversation.",
+  defaultInquiry = "",
+  submitLabel = "Send Message \u2192",
+}: ContactProps = {}) {
   const [status, setStatus] = useState<"idle"|"sending"|"sent"|"error">("idle");
-  const [form, setForm] = useState({ name:"", title:"", org:"", email:"", phone:"", inquiry:"", message:"" });
+  const blank = { name:"", title:"", org:"", email:"", phone:"", inquiry:defaultInquiry, message:"" };
+  const [form, setForm] = useState(blank);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement|HTMLTextAreaElement|HTMLSelectElement>) =>
     setForm(prev => ({ ...prev, [e.target.name]: e.target.value }));
@@ -27,7 +42,7 @@ export default function Contact() {
         body: JSON.stringify(form),
       });
       setStatus(res.ok ? "sent" : "error");
-      if (res.ok) setForm({ name:"", title:"", org:"", email:"", phone:"", inquiry:"", message:"" });
+      if (res.ok) setForm(blank);
     } catch { setStatus("error"); }
   };
 
@@ -40,7 +55,7 @@ export default function Contact() {
         <ScrollReveal>
           <div className="rounded-md text-center mb-18" style={{ background: "#142254", padding: "40px", marginBottom: "72px" }}>
             <h3 style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "26px", fontWeight: 800, color: "#fff", letterSpacing: "0.01em" }}>
-              Ready to Explore What <span style={{ color: "#C4973C" }}>G&amp;C Capital</span> Can Do For You?
+              {banner}
             </h3>
           </div>
         </ScrollReveal>
@@ -53,10 +68,10 @@ export default function Contact() {
                 <span style={{ fontSize: "8px" }}>◆</span> Get In Touch <span style={{ fontSize: "8px" }}>◆</span>
               </div>
               <h2 className="font-bold mb-5" style={{ fontFamily: "var(--font-playfair), Georgia, serif", fontSize: "clamp(30px, 3.5vw, 46px)", fontWeight: 800, color: "#142254", lineHeight: 1.15, letterSpacing: "-0.02em" }}>
-                Let&apos;s Start a Conversation.
+                {heading}
               </h2>
               <p style={{ fontSize: "17px", color: "#6B7A99", lineHeight: 1.75, maxWidth: "460px" }}>
-                Whether you are a healthcare organization seeking strategic capital, a technology platform looking for an experienced growth partner, or an investor seeking exposure to the RCM opportunity — we would welcome the conversation.
+                {intro}
               </p>
             </div>
             <form onSubmit={handleSubmit} className="space-y-4">
@@ -90,6 +105,8 @@ export default function Contact() {
                   <option value="">Select an inquiry type...</option>
                   <option>Investment Inquiry</option>
                   <option>Strategic Advisory</option>
+                  <option>Provider Revenue Cycle Services</option>
+                  <option>RCM Company Modernization</option>
                   <option>Partnership Discussion</option>
                   <option>General Inquiry</option>
                 </select>
@@ -102,7 +119,7 @@ export default function Contact() {
                 onMouseEnter={(e) => { (e.currentTarget.style.background = "#A8812E"); (e.currentTarget.style as CSSStyleDeclaration & {transform:string}).transform = "translateY(-1px)"; }}
                 onMouseLeave={(e) => { e.currentTarget.style.background = "#C4973C"; (e.currentTarget.style as CSSStyleDeclaration & {transform:string}).transform = "none"; }}
               >
-                {status === "sending" ? "Sending..." : status === "sent" ? "Message Sent ✓" : "Send Message →"}
+                {status === "sending" ? "Sending..." : status === "sent" ? "Message Sent ✓" : submitLabel}
               </button>
               {status === "sent" && (
                 <div style={{ background: "#f0faf4", border: "1.5px solid #48bb78", borderRadius: "6px", padding: "18px 20px", textAlign: "center", marginTop: "4px" }}>

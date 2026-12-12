@@ -8,6 +8,8 @@ import Approach from "@/components/Approach";
 import Insights from "@/components/Insights";
 import Leadership from "@/components/Leadership";
 import Vision from "@/components/Vision";
+import RCMServices from "@/components/RCMServices";
+import Board from "@/components/Board";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -23,6 +25,8 @@ export default function Home() {
         <Hero />
         <About />
         <Divider />
+        <RCMServices />
+        <Divider />
         <RCMOpportunity />
         <Divider />
         <TechAI />
@@ -34,6 +38,8 @@ export default function Home() {
         <Insights />
         <Divider />
         <Leadership />
+        <Divider />
+        <Board />
         <Divider />
         <Vision />
         <Divider />
